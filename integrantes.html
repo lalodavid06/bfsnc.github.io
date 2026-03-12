@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrantes | Sonora Bella Cuba</title>
+    <!-- CSS Principal y específico de integrantes -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/integrantes.css">
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/Logo (sin fondo).png">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo-container">
+                <img src="img/Logo (sin fondo).png" alt="Sonora Bella Cuba Logo" class="nav-logo-img">
+                <span class="nav-logo-text">Sonora Bella Cuba</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="index.html#historia" class="nav-link">Nuestra Historia</a></li>
+                <li class="nav-item"><a href="#inicio" class="nav-link active">Integrantes</a></li>
+                <li class="nav-item"><a href="index.html#presentaciones" class="nav-link">Presentaciones</a></li>
+                <li class="nav-item"><a href="index.html#galeria" class="nav-link">Galería</a></li>
+                <li class="nav-item"><a href="contrataciones.html" class="nav-link">Contrataciones</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section integrantes-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <img src="img/Logo (sin fondo).png" alt="Sonora Bella Cuba Logo" class="hero-logo">
+            <h1 class="hero-title">Nuestros Integrantes</h1>
+            <p class="hero-subtitle">Conoce a los talentosos músicos que dan vida y alma a la Sonora Bella Cuba</p>
+            <div class="hero-buttons">
+                <a href="#integrantes-list" class="btn btn-primary">Conocer al equipo</a>
+                <a href="contrataciones.html" class="btn btn-secondary">Contratar al grupo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de Integrantes -->
+    <section id="integrantes-list" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Nuestra Familia Musical</h2>
+            <p class="section-subtitle">Cada uno de nosotros lleva la música cubana en el alma</p>
+            
+            <!-- Filtros -->
+            <div class="integrante-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="viento">Viento</button>
+                <button class="filter-btn" data-filter="percusion">Percusión</button>
+                <button class="filter-btn" data-filter="cuerda">Cuerda</button>
+                <button class="filter-btn" data-filter="voz">Voz</button>
+            </div>
+
+            <!-- Grid de Integrantes con FOTOS REALES -->
+            <div class="integrantes-grid">
+                <!-- Angelo Alvarez - Trompeta (Viento) -->
+                <div class="integrante-card" data-category="viento">
+                    <div class="integrante-img-container">
+                        <img src="img/Angelo 2.jpg" alt="Angelo Alvarez" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-trumpet"></i>
+                            <span>Trompeta</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Angelo Alvarez</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 21 de agosto de 1984 | Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Estudió en la Escuela de Música Lauro Fuentes. Ingresó en la Banda del Ejército Oriental Militar, donde se perfeccionó como instrumentista.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Integró varias agrupaciones y participó en giras internacionales, llevando su trompeta por distintos escenarios del mundo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Joaquín Castillo Fredal - Piano (Cuerda) -->
+                <div class="integrante-card" data-category="cuerda">
+                    <div class="integrante-img-container">
+                        <img src="img/Joaquin.JPG" alt="Joaquín Castillo Fredal" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-piano"></i>
+                            <span>Piano y Dirección</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Joaquín Castillo Fredal</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 16 de agosto de 1962 | Santiago de Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Estudió en la Facultad de Ciencias Médicas y se graduó en piano en el Conservatorio Esteban Salas. También estudió armonía.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Integró por varios años la gran Orquesta Chepín Choven de Cuba. Realizó giras en España y Francia, e impartió talleres de música cubana en Francia. Director de la Sonora Bella Cuba.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frankis Lagno Rodriguez - Trombón (Viento) -->
+                <div class="integrante-card" data-category="viento">
+                    <div class="integrante-img-container">
+                        <img src="img/Frankis.JPG" alt="Frankis Lagno Rodriguez" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-music"></i>
+                            <span>Trombón</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Frankis Lagno Rodriguez</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 19 de julio de 1974 | Santiago de Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Se graduó en el Conservatorio Esteban Salas en dirección de conjuntos y como profesor de trombón.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Con el Septeto Turquino y la orquesta del Ballet Rakatan realizó giras en Europa, Australia, USA, Japón, China y Singapur.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Osmar Pineda Pérez - Bajo (Cuerda) y Voz -->
+                <div class="integrante-card" data-category="cuerda">
+                    <div class="integrante-img-container">
+                        <img src="img/Osmar.jpg" alt="Osmar Pineda Pérez" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-guitar"></i>
+                            <span>Bajo y Voz</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Osmar Pineda Pérez</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 4 de agosto de 1983 | Santiago de Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Aprendió guitarra y luego estudió en la Escuela de Música Lauro Fuentes.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Participó en giras internacionales, particularmente en Colombia y Venezuela. Ganó el primer premio en un concurso de treseros en Santiago de Cuba.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yunier Rondon Perez - Voz -->
+                <div class="integrante-card" data-category="voz">
+                    <div class="integrante-img-container">
+                        <img src="img/Yunier.JPG" alt="Yunier Rondon Perez" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-microphone"></i>
+                            <span>Vocalista</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Yunier Rondon Perez</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 9 de diciembre de 1983 | Bayamo, Granma</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Aprendiendo guitarra, surgió su vocación por el canto. A los 17 años empezó como vocalista.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Integró varias orquestas en Cuba y participó en giras internacionales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Walfrido Torres Leyva - Percusión -->
+                <div class="integrante-card" data-category="percusion">
+                    <div class="integrante-img-container">
+                        <img src="img/Walfrido.jpg" alt="Walfrido Torres Leyva" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-drum"></i>
+                            <span>Percusión</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Walfrido Torres Leyva</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 7 de febrero de 1971 | Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Estudió en el Conservatorio Lauro Fuentes de Santiago de Cuba.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Integró varias agrupaciones cubanas como La Ley del Son, Son 14 y la orquesta de Lázaro Rosabal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yadiel Torres Moraga - Voz -->
+                <div class="integrante-card" data-category="voz">
+                    <div class="integrante-img-container">
+                        <img src="img/Yadiel.jpg" alt="Yadiel Torres Moraga" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-microphone-alt"></i>
+                            <span>Cantante</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Yadiel Torres Moraga</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 3 de agosto de 1987 | Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Estudió en la Universidad Pedagógica de Santiago de Cuba y solfeo en la Escuela de Música Lauro Fuentes.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>De profesor de historia pasó a la música en 2011 como cantante de la orquesta Suena Cubano.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Luis Alberto Valadez León (Jordy León) - Percusión -->
+                <div class="integrante-card" data-category="percusion">
+                    <div class="integrante-img-container">
+                        <img src="img/Luis.jpg" alt="Jordy León" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-drum-steelpan"></i>
+                            <span>Percusión</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Jordy León</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 14 de octubre de 1979 | Culiacán, Sinaloa</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>A los 14 años integró la agrupación Aveciu como músico profesional, donde tocó por una década.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Participó en giras en USA con la orquesta del Circo Hermanos Vázquez y con el Flip Circus. Realizó varias giras por USA y Europa.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Daniel Zamora Rodríguez - Trombón (Viento) -->
+                <div class="integrante-card" data-category="viento">
+                    <div class="integrante-img-container">
+                        <img src="img/Daniel.jpg" alt="Daniel Zamora Rodríguez" class="integrante-foto">
+                        <div class="instrument-badge">
+                            <i class="fas fa-music"></i>
+                            <span>Trombón</span>
+                        </div>
+                    </div>
+                    <div class="integrante-info">
+                        <h3 class="integrante-name">Daniel Zamora Rodríguez</h3>
+                        <p class="integrante-birth"><i class="fas fa-birthday-cake"></i> 17 de diciembre de 1976 | Santiago de Cuba</p>
+                        <div class="integrante-studies">
+                            <h4><i class="fas fa-graduation-cap"></i> Formación</h4>
+                            <p>Estudió en la Escuela de Música Lauro Fuentes. A los 11 años integró la banda infantil del Palacio de los Pioneros y luego la Banda Municipal de Concierto en Santiago de Cuba.</p>
+                        </div>
+                        <div class="integrante-career">
+                            <h4><i class="fas fa-globe-americas"></i> Trayectoria</h4>
+                            <p>Integró varios grupos musicales como Son 14 y Son Caliente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Sonora Bella Cuba</h3>
+                    <p>Música cubana con esencia caribeña</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#historia">Nuestra Historia</a></li>
+                        <li><a href="integrantes.html">Integrantes</a></li>
+                        <li><a href="index.html#presentaciones">Presentaciones</a></li>
+                        <li><a href="index.html#galeria">Galería</a></li>
+                        <li><a href="contrataciones.html">Contrataciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+        <a href="https://www.facebook.com/profile.php?id=61580683823552" class="social-icon" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/sonorabellacuba?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-icon" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@sonorabellacuba?is_from_webapp=1&sender_device=pc" class="social-icon" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Sonora Bella Cuba. Todos los derechos reservados.</p>
+                <p><a href="privacidad.html">Aviso de Privacidad</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón de Volver Arriba -->
+    <button id="back-to-top" class="back-to-top-btn" title="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/integrantes.js"></script>
+</body>
+</html>

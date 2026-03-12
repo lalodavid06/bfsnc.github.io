@@ -1,0 +1,303 @@
+/* css/integrantes.css - Estilos exclusivos para la página de integrantes */
+
+/* Hero Section específico */
+.integrantes-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../Imágenes/integrantes-hero.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Grid de integrantes */
+.integrantes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+/* Tarjeta de cada integrante - Diseño de dos columnas */
+.integrante-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.integrante-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 45px rgba(231, 76, 60, 0.15);
+}
+
+/* Contenedor de la imagen/avatar */
+.integrante-img-container {
+    position: relative;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    min-height: 350px;
+}
+
+/* Avatar con iniciales (generado por JS) */
+.integrante-avatar {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border: 4px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    font-weight: 700;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.integrante-card:hover .integrante-avatar {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Badge del instrumento */
+.instrument-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid white;
+}
+
+.instrument-badge i {
+    font-size: 1.2rem;
+}
+
+/* Información del integrante */
+.integrante-info {
+    padding: 40px;
+    background-color: white;
+}
+
+.integrante-name {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.integrante-birth {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.integrante-birth i {
+    color: var(--secondary-color);
+}
+
+.integrante-studies,
+.integrante-career {
+    margin-bottom: 25px;
+}
+
+.integrante-studies h4,
+.integrante-career h4 {
+    font-size: 1.3rem;
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.integrante-studies h4 i,
+.integrante-career h4 i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+.integrante-studies p,
+.integrante-career p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    padding-left: 30px;
+}
+
+/* Filtros */
+.integrante-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.filter-btn {
+    padding: 12px 28px;
+    background-color: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .integrante-card {
+        grid-template-columns: 250px 1fr;
+    }
+    
+    .integrante-name {
+        font-size: 1.8rem;
+    }
+    
+    .integrante-avatar {
+        width: 160px;
+        height: 160px;
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .integrante-card {
+        grid-template-columns: 1fr;
+    }
+    
+    .integrante-img-container {
+        min-height: 300px;
+        padding: 20px;
+    }
+    
+    .integrante-avatar {
+        width: 140px;
+        height: 140px;
+        font-size: 2.5rem;
+    }
+    
+    .integrante-info {
+        padding: 30px;
+    }
+    
+    .integrante-name {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    
+    .integrante-birth {
+        justify-content: center;
+    }
+    
+    .instrument-badge {
+        bottom: 15px;
+        right: 15px;
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .integrante-filters {
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+    
+    .integrante-info {
+        padding: 25px;
+    }
+    
+    .integrante-studies p,
+    .integrante-career p {
+        padding-left: 0;
+        font-size: 1rem;
+    }
+    
+    .instrument-badge {
+        bottom: 10px;
+        right: 10px;
+        padding: 6px 12px;
+    }
+}
+/* Estilos para las fotografías reales de los integrantes */
+.integrante-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.5s ease;
+}
+
+.integrante-img-container {
+    position: relative;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;  /* Eliminamos el padding para que la imagen ocupe todo */
+    min-height: 400px;
+    overflow: hidden;  /* Importante para que la imagen no se salga del contenedor */
+}
+
+.integrante-card:hover .integrante-foto {
+    transform: scale(1.1);
+}
+
+/* Ajuste para el badge del instrumento (para que siempre sea visible sobre la foto) */
+.instrument-badge {
+    z-index: 10;
+}
+
+/* Responsive para las fotos */
+@media (max-width: 768px) {
+    .integrante-img-container {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 576px) {
+    .integrante-img-container {
+        min-height: 300px;
+    }
+}

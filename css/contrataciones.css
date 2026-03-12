@@ -1,0 +1,598 @@
+/* contrataciones.css - Estilos específicos para la página de contrataciones */
+
+/* Hero Section para contrataciones */
+.contrataciones-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('contrataciones-hero.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sección de introducción */
+.intro-contrataciones {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.intro-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 50px;
+    color: var(--text-light);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.benefit-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.benefit-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.8rem;
+}
+
+.benefit-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.benefit-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Sección tipos de eventos */
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.evento-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.evento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.evento-img {
+    height: 200px;
+    overflow: hidden;
+}
+
+.evento-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.evento-card:hover .evento-img img {
+    transform: scale(1.05);
+}
+
+.evento-content {
+    padding: 25px;
+}
+
+.evento-content h3 {
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.evento-content p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.evento-features {
+    list-style: none;
+    padding-left: 0;
+}
+
+.evento-features li {
+    margin-bottom: 8px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.evento-features li i {
+    color: var(--secondary-color);
+    position: absolute;
+    left: 0;
+    top: 3px;
+}
+
+/* Sección paquetes */
+.paquetes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.paquete-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.paquete-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.paquete-card.destacado {
+    border-color: var(--primary-color);
+}
+
+.paquete-badge {
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 5px 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transform: rotate(45deg);
+}
+
+.paquete-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.paquete-header h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.paquete-precio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.precio {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.duracion {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.paquete-body {
+    padding: 25px;
+}
+
+.paquete-features {
+    list-style: none;
+    padding-left: 0;
+}
+
+.paquete-features li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.paquete-features li i {
+    position: absolute;
+    left: 0;
+    top: 3px;
+}
+
+.paquete-features li i.fa-check {
+    color: var(--secondary-color);
+}
+
+.paquete-features li i.fa-times {
+    color: #e74c3c;
+}
+
+.paquete-footer {
+    padding: 0 25px 25px;
+    text-align: center;
+}
+
+.paquetes-nota {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #fff9e6;
+    border-left: 4px solid #f1c40f;
+    border-radius: var(--border-radius);
+}
+
+/* Sección qué incluye */
+.incluye-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.incluye-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.incluye-card:hover {
+    transform: translateY(-5px);
+}
+
+.incluye-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.5rem;
+}
+
+.incluye-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.incluye-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Sección proceso de contratación */
+.proceso-steps {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.step:not(:last-child):after {
+    content: '';
+    position: absolute;
+    left: 25px;
+    top: 60px;
+    bottom: -40px;
+    width: 2px;
+    background-color: #eee;
+    z-index: 1;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-right: 25px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.step-content p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Sección preguntas frecuentes */
+.faq-container {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.faq-item {
+    background-color: white;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.faq-question {
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq-question h3 {
+    color: var(--primary-dark);
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.faq-toggle {
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.faq-item.active .faq-toggle {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    padding: 0 25px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    padding: 0 25px 20px;
+    max-height: 500px;
+}
+
+.faq-answer p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Sección contacto para contrataciones */
+.contacto-contrataciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contacto-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+.contacto-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.5rem;
+}
+
+.contacto-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.contacto-card p {
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+.contacto-telefono {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.contacto-email {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    word-break: break-all;
+}
+
+.contacto-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.contacto-mensaje {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.contacto-mensaje h3 {
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.contacto-mensaje p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.info-checklist {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 25px;
+}
+
+.info-checklist li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+    color: var(--text-color);
+}
+
+.info-checklist li i {
+    color: var(--secondary-color);
+    position: absolute;
+    left: 0;
+    top: 3px;
+    font-size: 1.2rem;
+}
+
+.contacto-nota {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--secondary-color);
+}
+
+/* Sección testimonios de contrataciones */
+.testimonios-contrataciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.testimonio-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.testimonio-text {
+    margin-bottom: 20px;
+    font-style: italic;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.testimonio-autor h4 {
+    color: var(--primary-dark);
+    margin-bottom: 5px;
+}
+
+.testimonio-autor p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contacto-contrataciones {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .paquetes-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .benefits-grid,
+    .eventos-grid,
+    .incluye-grid,
+    .testimonios-contrataciones {
+        grid-template-columns: 1fr;
+    }
+    
+    .step {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .step-number {
+        margin-bottom: 15px;
+    }
+    
+    .step:not(:last-child):after {
+        left: 25px;
+        top: 80px;
+        bottom: -30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .paquete-badge {
+        font-size: 0.7rem;
+        right: -25px;
+        padding: 5px 25px;
+    }
+    
+    .contacto-buttons {
+        flex-direction: column;
+    }
+}
